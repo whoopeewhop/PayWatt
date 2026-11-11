@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp"
+            android:background="@drawable/card_bg">
+
+            <TextView android:text="@string/label_month"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/primary" android:textStyle="bold"/>
+            <Spinner android:id="@+id/spinnerMonthDetail"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:entries="@array/months"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layoutUnitsDetail"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:hint="@string/hint_units">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etUnitsDetail"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="number" android:maxLength="4"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView android:id="@+id/tvRebateDetail"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="Rebate: 0%"
+                android:textColor="@color/primary" android:textStyle="bold"/>
+            <SeekBar android:id="@+id/seekRebateDetail"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:max="5"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp"
+            android:layout_marginTop="16dp" android:background="@drawable/result_bg">
+            <TextView android:text="@string/label_total"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"/>
+            <TextView android:id="@+id/tvTotalDetail"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="RM 0.00" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:text="@string/label_final"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="@color/text_secondary"/>
+            <TextView android:id="@+id/tvFinalDetail"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="RM 0.00" android:textSize="28sp" android:textStyle="bold"
+                android:textColor="@color/success_green"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="16dp">
+            <Button android:id="@+id/btnUpdate"
+                android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                android:layout_marginEnd="8dp" android:text="@string/btn_update"
+                android:backgroundTint="@color/primary" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnDelete"
+                android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                android:layout_marginStart="8dp" android:text="@string/btn_delete"
+                android:backgroundTint="@color/error_red" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

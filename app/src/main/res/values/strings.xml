@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="title_history">Bill History</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About</string>
+    <string name="hint_units">Electricity used (kWh)</string>
+    <string name="helper_units">Enter a value from 1 to 1000</string>
+    <string name="error_units">Please enter units between 1 and 1000 kWh</string>
+    <string name="label_month">Select month</string>
+    <string name="label_rebate">Rebate: %1$d%%</string>
+    <string name="helper_rebate">Slide to choose rebate (0% - 5%)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_history">View History</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_delete">Delete</string>
+    <string name="label_total">Total Charges</string>
+    <string name="label_final">Final Cost (after rebate)</string>
+    <string name="empty_list">No records yet. Calculate and save a bill first.</string>
+    <string name="confirm_delete">Delete this record?</string>
+    <string name="about_name">Full Name: YOUR FULL NAME</string>
+    <string name="about_id">Student ID: 2024XXXXXX</string>
+    <string name="about_course">ICT602 - Mobile Technology and Development</string>
+    <string name="about_copyright">© 2026 YOUR FULL NAME. All rights reserved. UiTM.</string>
+    <string name="about_url">https://github.com/YOUR-USERNAME/ElectricityBill</string>
+    <string name="about_howto_title">How to use this app</string>
+    <string name="about_howto">1. Choose the month.\n2. Type the electricity units used (1–1000 kWh).\n3. Slide the rebate percentage (0–5%).\n4. Tap Calculate to see Total Charges and Final Cost.\n5. Tap Save to store the result.\n6. Tap View History to see all saved months.\n7. Tap a month to view details, then Update or Delete.</string>
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
