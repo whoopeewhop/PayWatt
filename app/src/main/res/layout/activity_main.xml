@@ -31,7 +31,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:layout_marginBottom="20dp"
+                android:layout_marginBottom="18dp"
                 android:text="Estimate your monthly electricity bill easily."
                 android:textColor="#718096"
                 android:textSize="14sp"/>
@@ -63,12 +63,30 @@
                     android:entries="@array/months"
                     android:spinnerMode="dropdown"/>
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Billing Year"
+                    android:textColor="#243D63"
+                    android:textStyle="bold"
+                    android:textSize="15sp"/>
+
+                <Spinner
+                    android:id="@+id/spinnerYear"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_input"
+                    android:paddingHorizontal="12dp"
+                    android:spinnerMode="dropdown"/>
+
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/layoutUnits"
                     style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="18dp"
+                    android:layout_marginTop="10dp"
                     android:hint="@string/hint_units"
                     app:helperText="@string/helper_units"
                     app:startIconDrawable="@drawable/ic_bolt"
@@ -86,45 +104,7 @@
                         android:maxLength="4"/>
                 </com.google.android.material.textfield.TextInputLayout>
 
-                <!-- Rebate -->
-                <TextView
-                    android:id="@+id/tvRebate"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="20dp"
-                    android:text="Rebate: 0%"
-                    android:textColor="#243D63"
-                    android:textSize="15sp"
-                    android:textStyle="bold"/>
-
-                <SeekBar
-                    android:id="@+id/seekRebate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:max="5"
-                    android:progress="0"/>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/helper_rebate"
-                    android:textColor="#718096"
-                    android:textSize="12sp"/>
-
             </LinearLayout>
-
-            <!-- Calculate button -->
-            <Button
-                android:id="@+id/btnCalculate"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="20dp"
-                android:text="@string/btn_calculate"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:textAllCaps="false"
-                android:background="@drawable/bg_button_primary"/>
 
             <!-- Result card -->
             <LinearLayout
@@ -137,42 +117,56 @@
                 android:background="@drawable/result_bg"
                 android:elevation="3dp">
 
+                <!-- Total Charges -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/label_total"
                     android:textColor="#718096"
-                    android:textSize="13sp"/>
+                    android:textSize="16sp"/>
 
                 <TextView
                     android:id="@+id/tvTotal"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="RM 0.00"
-                    android:textSize="24sp"
+                    android:textSize="30sp"
                     android:textStyle="bold"
                     android:textColor="#101D35"/>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginTop="14dp"
-                    android:layout_marginBottom="14dp"
-                    android:background="#E5EAF1"/>
-
+                <!-- Rebate Percentage -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Rebate Percentage"
+                    android:textColor="#718096"
+                    android:textSize="16sp"/>
+
+                <TextView
+                    android:id="@+id/tvRebate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0%"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#25845D"/>
+
+                <!-- Final Cost -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
                     android:text="@string/label_final"
                     android:textColor="#718096"
-                    android:textSize="13sp"/>
+                    android:textSize="16sp"/>
 
                 <TextView
                     android:id="@+id/tvFinal"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="RM 0.00"
-                    android:textSize="32sp"
+                    android:textSize="36sp"
                     android:textStyle="bold"
                     android:textColor="#25845D"/>
 
